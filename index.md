@@ -42,11 +42,11 @@ solutions that depend on the used programming language. Pick your language ...
 [Perl](solutions/language_dependent/perl/perl.md) | [Python](solutions/language_dependent/python/python.md) |
 [Ruby](solutions/language_dependent/ruby/ruby.md) | [Rust](solutions/language_dependent/rust/rust.md)
 
-<!-- ... or help us to add more language specific solutions. Here is the [template file](solutions/_template.md). -->
+<!-- ... or help us to add more language specific solutions. Here is the [template file](solutions/language_dependent/template.md). -->
 
-For [langserver](https://langserver.org) we have [dedicated tutorials](solutions/language_dependent/_langserver/langserver.md)
+For [langserver](https://langserver.org) we have [dedicated tutorials](solutions/language_dependent/langserver/langserver.md)
 in which we cover the installation, configuration and usage. There are already some langserver plugins availabe,
-but we will talk about the probably most used [CoC](solutions/language_dependent/_langserver/coc/coc.md) plugin first.
+but we will talk about the probably most used [CoC](solutions/language_dependent/langserver/coc/coc.md) plugin first.
 Maybe we can cover more when this chapter is finished.
 
 ## Link Collection
